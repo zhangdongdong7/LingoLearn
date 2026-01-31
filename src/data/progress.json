@@ -1,0 +1,19 @@
+﻿{
+  "stats": {
+    "streakDays": 5,
+    "vocabCount": 320,
+    "accuracy": 0.82,
+    "minutesWeek": 145
+  },
+  "chart": {
+    "labels": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "values": [20, 15, 25, 10, 30, 25, 20]
+  },
+  "badges": [
+    { "id": "b1", "title": "3-Day Streak", "desc": "Study 3 days in a row", "earned": true },
+    { "id": "b2", "title": "7-Day Streak", "desc": "Study 7 days in a row", "earned": false },
+    { "id": "b3", "title": "100 Words", "desc": "Learn 100 words", "earned": true },
+    { "id": "b4", "title": "Perfect Quiz", "desc": "Score 100% in a quiz", "earned": false },
+    { "id": "b5", "title": "Consistent", "desc": "Study 5 days a week", "earned": true }
+  ]
+}

@@ -1,0 +1,30 @@
+﻿[
+  {
+    "id": "q1",
+    "type": "choice",
+    "prompt": "Choose the correct meaning of 'focus'",
+    "options": ["集中", "环境", "习惯", "稳定"],
+    "answer": "集中"
+  },
+  {
+    "id": "q2",
+    "type": "fill",
+    "prompt": "Fill in the blank: I ___ my notes every night.",
+    "answer": "review",
+    "hint": "starts with r"
+  },
+  {
+    "id": "q3",
+    "type": "listening",
+    "prompt": "Listen and type the word you hear",
+    "audioText": "environment",
+    "answer": "environment"
+  },
+  {
+    "id": "q4",
+    "type": "sort",
+    "prompt": "Sort the words to make a sentence",
+    "items": ["to", "practice", "I", "want", "everyday"],
+    "answer": ["I", "want", "to", "practice", "everyday"]
+  }
+]

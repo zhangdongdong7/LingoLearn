@@ -1,0 +1,122 @@
+﻿[
+  {
+    "id": "w1",
+    "word": "focus",
+    "phonetic": "/ˈfoʊkəs/",
+    "meaning": "集中",
+    "example": "I need to focus on my homework.",
+    "image": "https://picsum.photos/seed/focus/600/400",
+    "audioText": "focus",
+    "level": "A2",
+    "tags": ["study", "mind"],
+    "details": {
+      "synonyms": ["concentrate", "attention"],
+      "note": "Often used as a verb or noun."
+    }
+  },
+  {
+    "id": "w2",
+    "word": "review",
+    "phonetic": "/rɪˈvjuː/",
+    "meaning": "复习",
+    "example": "I review my notes every night.",
+    "image": "https://picsum.photos/seed/review/600/400",
+    "audioText": "review",
+    "level": "A2",
+    "tags": ["study"],
+    "details": {
+      "synonyms": ["revise", "look over"],
+      "note": "Common in school contexts."
+    }
+  },
+  {
+    "id": "w3",
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "meaning": "环境",
+    "example": "A quiet environment helps learning.",
+    "image": "https://picsum.photos/seed/environment/600/400",
+    "audioText": "environment",
+    "level": "B1",
+    "tags": ["place", "science"],
+    "details": {
+      "synonyms": ["surroundings"],
+      "note": "Can mean natural or social surroundings."
+    }
+  },
+  {
+    "id": "w4",
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "meaning": "达成",
+    "example": "She achieved her goal.",
+    "image": "https://picsum.photos/seed/achieve/600/400",
+    "audioText": "achieve",
+    "level": "B1",
+    "tags": ["goal", "success"],
+    "details": {
+      "synonyms": ["accomplish", "reach"],
+      "note": "Often used with goals or dreams."
+    }
+  },
+  {
+    "id": "w5",
+    "word": "habit",
+    "phonetic": "/ˈhæbɪt/",
+    "meaning": "习惯",
+    "example": "Reading daily is a good habit.",
+    "image": "https://picsum.photos/seed/habit/600/400",
+    "audioText": "habit",
+    "level": "A2",
+    "tags": ["routine"],
+    "details": {
+      "synonyms": ["routine", "practice"],
+      "note": "Something you do regularly."
+    }
+  },
+  {
+    "id": "w6",
+    "word": "progress",
+    "phonetic": "/ˈprɑːɡrɛs/",
+    "meaning": "进步",
+    "example": "Your progress is impressive.",
+    "image": "https://picsum.photos/seed/progress/600/400",
+    "audioText": "progress",
+    "level": "A2",
+    "tags": ["study", "growth"],
+    "details": {
+      "synonyms": ["improvement", "advance"],
+      "note": "Can be a noun or verb."
+    }
+  },
+  {
+    "id": "w7",
+    "word": "practice",
+    "phonetic": "/ˈpræktɪs/",
+    "meaning": "练习",
+    "example": "Practice makes perfect.",
+    "image": "https://picsum.photos/seed/practice/600/400",
+    "audioText": "practice",
+    "level": "A1",
+    "tags": ["study"],
+    "details": {
+      "synonyms": ["exercise", "training"],
+      "note": "Repeated action to improve."
+    }
+  },
+  {
+    "id": "w8",
+    "word": "steady",
+    "phonetic": "/ˈstɛdi/",
+    "meaning": "稳定的",
+    "example": "Keep a steady pace.",
+    "image": "https://picsum.photos/seed/steady/600/400",
+    "audioText": "steady",
+    "level": "B1",
+    "tags": ["speed", "control"],
+    "details": {
+      "synonyms": ["stable", "consistent"],
+      "note": "Often used for pace or progress."
+    }
+  }
+]
